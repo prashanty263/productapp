@@ -23,7 +23,7 @@ import com.product.dto.Product;
 public class ProductController {
 	
 	private static List<Product> productList = new ArrayList<Product>();
-	private static int productIdCounter = 0;
+	private static int productIdCounter = 1;
 	static {
 		productList.add(new Product(++productIdCounter, "Chairs", 30, 1500));
 		productList.add(new Product(++productIdCounter, "Tables", 15, 6000));
